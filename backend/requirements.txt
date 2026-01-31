@@ -1,0 +1,22 @@
+# ORBITAL GUARDIAN Backend Dependencies
+# Python 3.9+ required
+
+# Web framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# HTTP client for Space-Track API
+httpx==0.26.0
+
+# SGP4 orbital propagation
+sgp4==2.23
+
+# Environment variable management
+python-dotenv==1.0.0
+
+# Data validation
+pydantic==2.5.3
+
+# For development
+pytest==7.4.4
+pytest-asyncio==0.23.3

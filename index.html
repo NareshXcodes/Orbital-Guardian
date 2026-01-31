@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Real-Time Satellite Collision Risk Dashboard - Track satellites and space debris, monitor collision risks using Space-Track.org data and SGP4 propagation" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>ORBITAL GUARDIAN | Satellite Collision Risk Dashboard</title>
+    <style>
+      /* Prevent flash of unstyled content */
+      html {
+        background-color: #020617;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #020617;
+      }
+      /* Loading spinner */
+      #root:empty::after {
+        content: '';
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        width: 40px;
+        height: 40px;
+        margin: -20px 0 0 -20px;
+        border: 3px solid #1e293b;
+        border-top-color: #06b6d4;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
